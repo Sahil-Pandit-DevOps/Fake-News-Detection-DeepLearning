@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+tensorflow>=2.6
+transformers
+datasets
+torch
+sentencepiece
+joblib
+nltk
+shap
